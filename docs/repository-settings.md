@@ -1,116 +1,264 @@
 # Repository settings
 
-Canonical local nonsecret administrative readback for `heatwaveqc/Creatures-of-the-Night`. GitHub remains authoritative. Authorization and coordination: [Standards #103](https://github.com/heatwaveqc/Tyr-Development-Standards/issues/103), [local readback](https://github.com/heatwaveqc/Creatures-of-the-Night/issues/2#issuecomment-7426306734). Observed at **2026-12-04T22:45:36Z** using existing owner-local GitHub CLI access as `heatwaveqc`; no credential values were exported. This is an initial mirror, not authority to merge, release or activate automation.
+[Tyr-Development/Creatures-of-the-Night](https://github.com/Tyr-Development/Creatures-of-the-Night) · public repository 1479769265. GitHub remains authoritative. Codex verified these settings with owner-local administrator access at 2026-12-20T19:05:52Z. See [authorization](https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892698548), [readback](https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892728069) and [integration operations](INTEGRATION-OPERATIONS.md).
 
 ## Verified scalar settings
 
-`TYR_NATIVE_INTEGRATION_ENABLED` is verified **unset** (null below), not an unknown value: authenticated direct GET returned 404 and the successful complete repository-variable inventory omitted it. Unset is a disabled state under the reviewed installation contract. No settings were changed during this readback. No environment variable scope was changed or inferred. Release enablement and secret values are outside this snapshot.
+Null marks a verified absence from the empty repository variable inventory. Numbered patterns preserve the selected Actions policy in order. No workflow approval, deployment environment, legacy executor or distribution activation. No secret values were collected.
 
 <!-- tyr-settings:begin -->
 ```json
 {
-  "repository": "heatwaveqc/Creatures-of-the-Night",
+  "repository": "Tyr-Development/Creatures-of-the-Night",
   "schema": 1,
   "settings": {
-    "actions.setting.allowed_actions": {
-      "authorization": "https://github.com/heatwaveqc/Tyr-Development-Standards/issues/103",
-      "evidence": "https://github.com/heatwaveqc/Creatures-of-the-Night/issues/2#issuecomment-7426306734",
+    "repository.id": {
       "kind": "nonsecret",
-      "value": "all",
-      "verified_at": "2026-12-04T22:45:36Z",
+      "verified_at": "2026-12-20T19:05:52Z",
       "verified_by": "heatwaveqc",
-      "workstream": "Codex Standards #103 administrative rollout"
+      "workstream": "Codex CotN #1 onboarding",
+      "authorization": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892698548",
+      "evidence": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892728069",
+      "value": 1479769265
     },
-    "actions.setting.can_approve_pull_request_reviews": {
-      "authorization": "https://github.com/heatwaveqc/Tyr-Development-Standards/issues/103",
-      "evidence": "https://github.com/heatwaveqc/Creatures-of-the-Night/issues/2#issuecomment-7426306734",
+    "repository.full_name": {
       "kind": "nonsecret",
-      "value": false,
-      "verified_at": "2026-12-04T22:45:36Z",
+      "verified_at": "2026-12-20T19:05:52Z",
       "verified_by": "heatwaveqc",
-      "workstream": "Codex Standards #103 administrative rollout"
+      "workstream": "Codex CotN #1 onboarding",
+      "authorization": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892698548",
+      "evidence": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892728069",
+      "value": "Tyr-Development/Creatures-of-the-Night"
     },
-    "actions.setting.default_workflow_permissions": {
-      "authorization": "https://github.com/heatwaveqc/Tyr-Development-Standards/issues/103",
-      "evidence": "https://github.com/heatwaveqc/Creatures-of-the-Night/issues/2#issuecomment-7426306734",
+    "repository.visibility": {
       "kind": "nonsecret",
-      "value": "read",
-      "verified_at": "2026-12-04T22:45:36Z",
+      "verified_at": "2026-12-20T19:05:52Z",
       "verified_by": "heatwaveqc",
-      "workstream": "Codex Standards #103 administrative rollout"
+      "workstream": "Codex CotN #1 onboarding",
+      "authorization": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892698548",
+      "evidence": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892728069",
+      "value": "public"
     },
-    "actions.setting.enabled": {
-      "authorization": "https://github.com/heatwaveqc/Tyr-Development-Standards/issues/103",
-      "evidence": "https://github.com/heatwaveqc/Creatures-of-the-Night/issues/2#issuecomment-7426306734",
+    "repository.default_branch": {
       "kind": "nonsecret",
-      "value": true,
-      "verified_at": "2026-12-04T22:45:36Z",
+      "verified_at": "2026-12-20T19:05:52Z",
       "verified_by": "heatwaveqc",
-      "workstream": "Codex Standards #103 administrative rollout"
-    },
-    "actions.variable.TYR_NATIVE_INTEGRATION_ENABLED": {
-      "authorization": "https://github.com/heatwaveqc/Tyr-Development-Standards/issues/103",
-      "evidence": "https://github.com/heatwaveqc/Creatures-of-the-Night/issues/2#issuecomment-7426306734",
-      "kind": "nonsecret",
-      "value": null,
-      "verified_at": "2026-12-04T22:45:36Z",
-      "verified_by": "heatwaveqc",
-      "workstream": "Codex Standards #103 administrative rollout"
+      "workstream": "Codex CotN #1 onboarding",
+      "authorization": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892698548",
+      "evidence": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892728069",
+      "value": "main"
     },
     "repository.allow_auto_merge": {
-      "authorization": "https://github.com/heatwaveqc/Tyr-Development-Standards/issues/103",
-      "evidence": "https://github.com/heatwaveqc/Creatures-of-the-Night/issues/2#issuecomment-7426306734",
       "kind": "nonsecret",
-      "value": false,
-      "verified_at": "2026-12-04T22:45:36Z",
+      "verified_at": "2026-12-20T19:05:52Z",
       "verified_by": "heatwaveqc",
-      "workstream": "Codex Standards #103 administrative rollout"
+      "workstream": "Codex CotN #1 onboarding",
+      "authorization": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892698548",
+      "evidence": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892728069",
+      "value": false
     },
     "repository.allow_merge_commit": {
-      "authorization": "https://github.com/heatwaveqc/Tyr-Development-Standards/issues/103",
-      "evidence": "https://github.com/heatwaveqc/Creatures-of-the-Night/issues/2#issuecomment-7426306734",
       "kind": "nonsecret",
-      "value": true,
-      "verified_at": "2026-12-04T22:45:36Z",
+      "verified_at": "2026-12-20T19:05:52Z",
       "verified_by": "heatwaveqc",
-      "workstream": "Codex Standards #103 administrative rollout"
+      "workstream": "Codex CotN #1 onboarding",
+      "authorization": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892698548",
+      "evidence": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892728069",
+      "value": true
+    },
+    "repository.allow_rebase_merge": {
+      "kind": "nonsecret",
+      "verified_at": "2026-12-20T19:05:52Z",
+      "verified_by": "heatwaveqc",
+      "workstream": "Codex CotN #1 onboarding",
+      "authorization": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892698548",
+      "evidence": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892728069",
+      "value": false
+    },
+    "repository.allow_squash_merge": {
+      "kind": "nonsecret",
+      "verified_at": "2026-12-20T19:05:52Z",
+      "verified_by": "heatwaveqc",
+      "workstream": "Codex CotN #1 onboarding",
+      "authorization": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892698548",
+      "evidence": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892728069",
+      "value": false
     },
     "repository.delete_branch_on_merge": {
-      "authorization": "https://github.com/heatwaveqc/Tyr-Development-Standards/issues/103",
-      "evidence": "https://github.com/heatwaveqc/Creatures-of-the-Night/issues/2#issuecomment-7426306734",
       "kind": "nonsecret",
-      "value": true,
-      "verified_at": "2026-12-04T22:45:36Z",
+      "verified_at": "2026-12-20T19:05:52Z",
       "verified_by": "heatwaveqc",
-      "workstream": "Codex Standards #103 administrative rollout"
+      "workstream": "Codex CotN #1 onboarding",
+      "authorization": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892698548",
+      "evidence": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892728069",
+      "value": true
+    },
+    "repository.owner_id": {
+      "kind": "nonsecret",
+      "verified_at": "2026-12-20T19:05:52Z",
+      "verified_by": "heatwaveqc",
+      "workstream": "Codex CotN #1 onboarding",
+      "authorization": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892698548",
+      "evidence": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892728069",
+      "value": 365746652
+    },
+    "repository.owner_type": {
+      "kind": "nonsecret",
+      "verified_at": "2026-12-20T19:05:52Z",
+      "verified_by": "heatwaveqc",
+      "workstream": "Codex CotN #1 onboarding",
+      "authorization": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892698548",
+      "evidence": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892728069",
+      "value": "Organization"
+    },
+    "actions.setting.enabled": {
+      "kind": "nonsecret",
+      "verified_at": "2026-12-20T19:05:52Z",
+      "verified_by": "heatwaveqc",
+      "workstream": "Codex CotN #1 onboarding",
+      "authorization": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892698548",
+      "evidence": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892728069",
+      "value": true
+    },
+    "actions.setting.allowed_actions": {
+      "kind": "nonsecret",
+      "verified_at": "2026-12-20T19:05:52Z",
+      "verified_by": "heatwaveqc",
+      "workstream": "Codex CotN #1 onboarding",
+      "authorization": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892698548",
+      "evidence": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892728069",
+      "value": "selected"
+    },
+    "actions.setting.sha_pinning_required": {
+      "kind": "nonsecret",
+      "verified_at": "2026-12-20T19:05:52Z",
+      "verified_by": "heatwaveqc",
+      "workstream": "Codex CotN #1 onboarding",
+      "authorization": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892698548",
+      "evidence": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892728069",
+      "value": false
+    },
+    "actions.setting.default_workflow_permissions": {
+      "kind": "nonsecret",
+      "verified_at": "2026-12-20T19:05:52Z",
+      "verified_by": "heatwaveqc",
+      "workstream": "Codex CotN #1 onboarding",
+      "authorization": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892698548",
+      "evidence": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892728069",
+      "value": "read"
+    },
+    "actions.setting.can_approve_pull_request_reviews": {
+      "kind": "nonsecret",
+      "verified_at": "2026-12-20T19:05:52Z",
+      "verified_by": "heatwaveqc",
+      "workstream": "Codex CotN #1 onboarding",
+      "authorization": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892698548",
+      "evidence": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892728069",
+      "value": false
+    },
+    "actions.setting.github_owned_allowed": {
+      "kind": "nonsecret",
+      "verified_at": "2026-12-20T19:05:52Z",
+      "verified_by": "heatwaveqc",
+      "workstream": "Codex CotN #1 onboarding",
+      "authorization": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892698548",
+      "evidence": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892728069",
+      "value": true
+    },
+    "actions.setting.verified_allowed": {
+      "kind": "nonsecret",
+      "verified_at": "2026-12-20T19:05:52Z",
+      "verified_by": "heatwaveqc",
+      "workstream": "Codex CotN #1 onboarding",
+      "authorization": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892698548",
+      "evidence": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892728069",
+      "value": false
+    },
+    "actions.setting.patterns_allowed_count": {
+      "kind": "nonsecret",
+      "verified_at": "2026-12-20T19:05:52Z",
+      "verified_by": "heatwaveqc",
+      "workstream": "Codex CotN #1 onboarding",
+      "authorization": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892698548",
+      "evidence": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892728069",
+      "value": 2
+    },
+    "actions.setting.patterns_allowed_1": {
+      "kind": "nonsecret",
+      "verified_at": "2026-12-20T19:05:52Z",
+      "verified_by": "heatwaveqc",
+      "workstream": "Codex CotN #1 onboarding",
+      "authorization": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892698548",
+      "evidence": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892728069",
+      "value": "gradle/actions/*"
+    },
+    "actions.setting.patterns_allowed_2": {
+      "kind": "nonsecret",
+      "verified_at": "2026-12-20T19:05:52Z",
+      "verified_by": "heatwaveqc",
+      "workstream": "Codex CotN #1 onboarding",
+      "authorization": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892698548",
+      "evidence": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892728069",
+      "value": "Tyr-Development/Tyr-Development-Standards/.github/workflows/standalone-module-ci.yml@36e5713e7b2de10575a1bc8d4064c3e01ddba1be"
+    },
+    "actions.variable.TYR_NATIVE_INTEGRATION_ENABLED": {
+      "kind": "nonsecret",
+      "verified_at": "2026-12-20T19:05:52Z",
+      "verified_by": "heatwaveqc",
+      "workstream": "Codex CotN #1 onboarding",
+      "authorization": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892698548",
+      "evidence": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892728069",
+      "value": null
+    },
+    "actions.variable.TYR_RELEASE_ENABLED": {
+      "kind": "nonsecret",
+      "verified_at": "2026-12-20T19:05:52Z",
+      "verified_by": "heatwaveqc",
+      "workstream": "Codex CotN #1 onboarding",
+      "authorization": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892698548",
+      "evidence": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892728069",
+      "value": null
+    },
+    "actions.setting.module_ci_workflow_id": {
+      "kind": "nonsecret",
+      "verified_at": "2026-12-20T19:05:52Z",
+      "verified_by": "heatwaveqc",
+      "workstream": "Codex CotN #1 onboarding",
+      "authorization": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892698548",
+      "evidence": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892728069",
+      "value": 460972312
+    },
+    "actions.setting.module_ci_workflow_state": {
+      "kind": "nonsecret",
+      "verified_at": "2026-12-20T19:05:52Z",
+      "verified_by": "heatwaveqc",
+      "workstream": "Codex CotN #1 onboarding",
+      "authorization": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892698548",
+      "evidence": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892728069",
+      "value": "active"
+    },
+    "repository.merge_queue_enabled": {
+      "kind": "nonsecret",
+      "verified_at": "2026-12-20T19:05:52Z",
+      "verified_by": "heatwaveqc",
+      "workstream": "Codex CotN #1 onboarding",
+      "authorization": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892698548",
+      "evidence": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892728069",
+      "value": false
     }
   }
 }
 ```
 <!-- tyr-settings:end -->
 
-## Native protection baseline
+## Effective main protection
 
-- Repository numeric ID: `1479769265`; trusted default: `main`; intended integration target: `main`.
-- Default source at capture: `4a86b8232ec80cb0a70bacad966bb5d2450616df`. This is historical provenance, not an expected future branch tip.
-- Governance: `613440fc962af4b7649c81b0d2ac270ef9634b84`. Executable adoption pin: `cdcb79e1dbd68929de0bd49c0c6af2f55e9be8f4`; no floating executable ref.
-- Verified native required contexts/apps: `[]`.
-- Native ruleset/effective-rule GETs were performed with owner authority; ordinary runner omission is not empty/no-bypass proof. Runtime must follow the accepted baseline-and-native-enforcement contract.
+[Protect Main 30064219](https://github.com/Tyr-Development/Creatures-of-the-Night/rules/30064219) is active for `refs/heads/main` alone with no bypass actors or exclusions. Administrator ruleset and effective branch readbacks agree.
 
-No repository ruleset was configured at capture. No missing/unknown protection is represented as compliant.
+- Require a pull request with a merge commit. Zero native approving reviews required. The technical review and local authorization contract still applies.
+- Block deletion and non-fast-forward pushes. Require strict up-to-date `module / verify` from GitHub Actions app 15368, including on creation.
+- Bootstrap uses protected PRs. The queue and repository auto-merge are off at this snapshot.
 
-Effective rules for the intended target: none; native installation blocked.
+## CI and provenance
 
-## Actions visibility and CI evidence
-
-Provider `heatwaveqc/Tyr-Development-Standards` is public and shares the repository owner. Existing Actions policy is preserved. GitHub documents same-owner actions/reusable workflows as allowed in selected-owner policy; no broad wildcard was added. Actual reusable resolution and repository-local token operation must still be verified after reviewed installation.
-
-No qualifying product CI proof established by this snapshot; do not infer a required workflow from a name alone.
-
-## Adoption disposition
-
-No native protection/required gate is configured for the intended target. Local integrator must establish reviewed actual gate and authority before activation; this snapshot does not invent a check or ruleset.
-
-Bootstrap/concept or documentation-only state: no reviewed product gate and/or standing delegated local integration authority established by this snapshot.
-
-No caller, native config, grant, build, gameplay or release acceptance is asserted. No automated stale-head advancement. Local integration writer owns adoption and any separately reviewed activation; recheck settings/policy and reconcile this mirror on actual changes. [Shared installation contract](https://github.com/heatwaveqc/Tyr-Development-Standards/blob/613440fc962af4b7649c81b0d2ac270ef9634b84/docs/integration-consumer-installation.md). Existing local settings checklists and stricter authority remain in force.
+The organization [bootstrap check](https://github.com/Tyr-Development/Creatures-of-the-Night/actions/runs/50573424873/attempts/2) verified #7 at `f3d18db19b18a5d47b669a1d934b75cb5c3a69ac`. [Main CI](https://github.com/Tyr-Development/Creatures-of-the-Night/actions/runs/50667387089) verified `840f20730d6208b5151d796d4d67ec1080f91558`. Only Module CI is installed. All twelve shared status labels exist. The [earlier personal-namespace snapshot](https://github.com/Tyr-Development/Creatures-of-the-Night/blob/602b2a9fbdf4234e6d4d452d07cd092dcc487bb3/docs/repository-settings.md) is historical evidence.
