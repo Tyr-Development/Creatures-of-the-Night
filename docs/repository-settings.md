@@ -1,10 +1,10 @@
 # Repository settings
 
-[Tyr-Development/Creatures-of-the-Night](https://github.com/Tyr-Development/Creatures-of-the-Night) · public repository 1479769265. GitHub remains authoritative. Codex verified these settings with owner-local administrator access at 2026-12-20T19:05:52Z. See [authorization](https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892698548), [readback](https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892728069) and [integration operations](INTEGRATION-OPERATIONS.md).
+[Tyr-Development/Creatures-of-the-Night](https://github.com/Tyr-Development/Creatures-of-the-Night) · public repository 1479769265. GitHub remains authoritative. Codex verified these settings with owner-local administrator access at 2026-12-20T19:14:13Z. See [authorization](https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892698548), [readback](https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892854979) and [integration operations](INTEGRATION-OPERATIONS.md).
 
 ## Verified scalar settings
 
-Null marks a verified absence from the empty repository variable inventory. Numbered patterns preserve the selected Actions policy in order. No workflow approval, deployment environment, legacy executor or distribution activation. No secret values were collected.
+Unchanged values retain their original verified bootstrap receipts. Null marks a verified absence from the empty repository variable inventory. Numbered patterns preserve the selected Actions policy in order. No workflow approval, deployment environment, legacy executor or distribution activation. No secret values were collected.
 
 <!-- tyr-settings:begin -->
 ```json
@@ -50,12 +50,12 @@ Null marks a verified absence from the empty repository variable inventory. Numb
     },
     "repository.allow_auto_merge": {
       "kind": "nonsecret",
-      "verified_at": "2026-12-20T19:05:52Z",
+      "verified_at": "2026-12-20T19:14:13Z",
       "verified_by": "heatwaveqc",
       "workstream": "Codex CotN #1 onboarding",
       "authorization": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892698548",
-      "evidence": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892728069",
-      "value": false
+      "evidence": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892854979",
+      "value": true
     },
     "repository.allow_merge_commit": {
       "kind": "nonsecret",
@@ -239,12 +239,75 @@ Null marks a verified absence from the empty repository variable inventory. Numb
     },
     "repository.merge_queue_enabled": {
       "kind": "nonsecret",
-      "verified_at": "2026-12-20T19:05:52Z",
+      "verified_at": "2026-12-20T19:14:13Z",
       "verified_by": "heatwaveqc",
       "workstream": "Codex CotN #1 onboarding",
       "authorization": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892698548",
-      "evidence": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892728069",
-      "value": false
+      "evidence": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892854979",
+      "value": true
+    },
+    "repository.merge_queue_merge_method": {
+      "kind": "nonsecret",
+      "verified_at": "2026-12-20T19:14:13Z",
+      "verified_by": "heatwaveqc",
+      "workstream": "Codex CotN #1 onboarding",
+      "authorization": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892698548",
+      "evidence": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892854979",
+      "value": "MERGE"
+    },
+    "repository.merge_queue_max_entries_to_build": {
+      "kind": "nonsecret",
+      "verified_at": "2026-12-20T19:14:13Z",
+      "verified_by": "heatwaveqc",
+      "workstream": "Codex CotN #1 onboarding",
+      "authorization": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892698548",
+      "evidence": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892854979",
+      "value": 2
+    },
+    "repository.merge_queue_min_entries_to_merge": {
+      "kind": "nonsecret",
+      "verified_at": "2026-12-20T19:14:13Z",
+      "verified_by": "heatwaveqc",
+      "workstream": "Codex CotN #1 onboarding",
+      "authorization": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892698548",
+      "evidence": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892854979",
+      "value": 1
+    },
+    "repository.merge_queue_max_entries_to_merge": {
+      "kind": "nonsecret",
+      "verified_at": "2026-12-20T19:14:13Z",
+      "verified_by": "heatwaveqc",
+      "workstream": "Codex CotN #1 onboarding",
+      "authorization": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892698548",
+      "evidence": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892854979",
+      "value": 2
+    },
+    "repository.merge_queue_min_entries_to_merge_wait_minutes": {
+      "kind": "nonsecret",
+      "verified_at": "2026-12-20T19:14:13Z",
+      "verified_by": "heatwaveqc",
+      "workstream": "Codex CotN #1 onboarding",
+      "authorization": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892698548",
+      "evidence": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892854979",
+      "value": 0
+    },
+    "repository.merge_queue_grouping_strategy": {
+      "kind": "nonsecret",
+      "verified_at": "2026-12-20T19:14:13Z",
+      "verified_by": "heatwaveqc",
+      "workstream": "Codex CotN #1 onboarding",
+      "authorization": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892698548",
+      "evidence": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892854979",
+      "value": "ALLGREEN"
+    },
+    "repository.merge_queue_check_response_timeout_minutes": {
+      "kind": "nonsecret",
+      "verified_at": "2026-12-20T19:14:13Z",
+      "verified_by": "heatwaveqc",
+      "workstream": "Codex CotN #1 onboarding",
+      "authorization": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892698548",
+      "evidence": "https://github.com/Tyr-Development/Creatures-of-the-Night/issues/1#issuecomment-7892854979",
+      "value": 30
     }
   }
 }
@@ -257,7 +320,7 @@ Null marks a verified absence from the empty repository variable inventory. Numb
 
 - Require a pull request with a merge commit. Zero native approving reviews required. The technical review and local authorization contract still applies.
 - Block deletion and non-fast-forward pushes. Require strict up-to-date `module / verify` from GitHub Actions app 15368, including on creation.
-- Bootstrap uses protected PRs. The queue and repository auto-merge are off at this snapshot.
+- Native queue active with MERGE, ALLGREEN, up to two groups building and one to two entries per merge. No minimum wait, 30-minute check timeout. Repository auto-merge capability supports individual authorized admissions. Verify hosted acceptance in #1 before ordinary admissions.
 
 ## CI and provenance
 
