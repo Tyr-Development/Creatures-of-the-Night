@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:book",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:max_stack_size": 1,
+                "minecraft:custom_name": "{\"text\": \"Fire Bolt\", \"color\": \"gold\"}",
+                "minecraft:lore": [
+                  "{\"text\": \"Right-click to cast • /cotn to study\"}"
+                ],
+                "minecraft:custom_data": {
+                  "tyr_cotn_spell": {
+                    "primary": {
+                      "noun": "fire",
+                      "power": 2,
+                      "speed": 2,
+                      "moves": [
+                        "look"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

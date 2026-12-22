@@ -4,6 +4,10 @@ By heatwaveqc, ChatGPT, and the Creatures of the Night contributors.
 
 Standalone NeoForge module for Minecraft 1.21.1. The initial build registers the module with NeoForge. Factions, transformations and settlement simulation are still design work tracked in [TMM #842](https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/842) and [CotN #4](https://github.com/heatwaveqc/Creatures-of-the-Night/issues/4). No pack or external transformation provider is required.
 
+## Spellcraft prototype
+
+[Try the five levels of spell construction](docs/SPELLCRAFT.md) with a prepared Fire Bolt book. This experiment uses vanilla items and requires no Progression installation. It adds no automatic chest spawns.
+
 ## Verification
 
 Use JDK 21 and Gradle 9.2.1. ModDevGradle 2.0.148 resolves NeoForge 21.1.265 and its default Mojang mappings. The first run needs network access for tools, dependencies and test assets.
