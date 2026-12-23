@@ -8,6 +8,10 @@ Standalone NeoForge module for Minecraft 1.21.1. The initial build registers the
 
 [Try the five levels of spell construction](docs/SPELLCRAFT.md) with a prepared Fire Bolt book. This experiment uses vanilla items and requires no Progression installation. It adds no automatic chest spawns.
 
+## Boss encounters
+
+[Run the Eclipse encounter](docs/BOSS-ENCOUNTERS.md) on a chosen mob or author a new attack rotation in a datapack. Test encounters require operator access and never start automatically.
+
 ## Verification
 
 Use JDK 21 and Gradle 9.2.1. ModDevGradle 2.0.148 resolves NeoForge 21.1.265 and its default Mojang mappings. The first run needs network access for tools, dependencies and test assets.

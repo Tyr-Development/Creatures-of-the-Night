@@ -171,7 +171,7 @@ class SpellcraftTest {
         assertFalse(book.has(DataComponents.CUSTOM_DATA));
     }
 
-    @Test void workshopIsRegisteredOnTheNeoForgeGameBus() {
+    @Test void workshopAndBossCommandsShareTheRootOnTheNeoForgeGameBus() {
         var dispatcher = new CommandDispatcher<CommandSourceStack>();
         var registries = RegistryAccess.fromRegistryOfRegistries(BuiltInRegistries.REGISTRY);
         NeoForge.EVENT_BUS.post(new RegisterCommandsEvent(dispatcher, Commands.CommandSelection.DEDICATED,
@@ -179,6 +179,9 @@ class SpellcraftTest {
         var root = dispatcher.getRoot().getChild("cotn");
         assertNotNull(root.getCommand());
         assertNotNull(root.getChild("action").getCommand());
+        var boss = root.getChild("boss");
+        assertNotNull(boss.getChild("start").getChild("mob").getChild("plan").getCommand());
+        assertNotNull(boss.getChild("stop").getChild("mob").getCommand());
     }
 
     @Test void knowingOneControlDoesNotGrantTheRestOfABorrowedDesign() {
