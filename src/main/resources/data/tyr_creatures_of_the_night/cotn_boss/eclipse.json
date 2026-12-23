@@ -1,0 +1,33 @@
+{
+  "phases": [
+    {
+      "health": 1.0,
+      "rotation": [
+        {
+          "warning_ticks": 40, "recovery_ticks": 35, "damage": 4,
+          "circles": [{"radius": 2.5}]
+        },
+        {
+          "warning_ticks": 30, "recovery_ticks": 30, "damage": 5,
+          "circles": [{"x": -3, "radius": 2}, {"radius": 2}, {"x": 3, "radius": 2}]
+        }
+      ]
+    },
+    {
+      "health": 0.5,
+      "rotation": [
+        {
+          "warning_ticks": 25, "recovery_ticks": 20, "damage": 6,
+          "circles": [
+            {"radius": 2}, {"x": -4, "radius": 2.5}, {"x": 4, "radius": 2.5},
+            {"z": -4, "radius": 2.5}, {"z": 4, "radius": 2.5}
+          ]
+        },
+        {
+          "warning_ticks": 20, "recovery_ticks": 25, "damage": 5,
+          "circles": [{"radius": 3}]
+        }
+      ]
+    }
+  ]
+}
